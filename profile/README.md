@@ -10,16 +10,22 @@
 
 ## Current projects
 
+### [milim](https://github.com/bildhaus/milim)
+
+Your local control plane for coding agents.
+
+[Website](https://milim.ai/) · [Documentation](https://docs.milim.ai/) · [Releases](https://github.com/bildhaus/milim/releases) · [Source](https://github.com/bildhaus/milim)
+
 ### [wheeljack](https://github.com/bildhaus/wheeljack)
 
 A local-first desktop workspace for coding agents, terminals, isolated task lanes, and review.
 
 [Website](https://wheeljack.dev/) · [Releases](https://github.com/bildhaus/wheeljack/releases) · [Source](https://github.com/bildhaus/wheeljack)
 
-### [milim](https://github.com/bildhaus/milim)
+### [explorie](https://github.com/bildhaus/explorie)
 
-Your local control plane for coding agents.
+A robust file manager for Windows and macOS.
 
-[Website](https://milim.ai/) · [Documentation](https://docs.milim.ai/) · [Releases](https://github.com/bildhaus/milim/releases) · [Source](https://github.com/bildhaus/milim)
+[Releases](https://github.com/bildhaus/explorie/releases) · [Source](https://github.com/bildhaus/explorie)
 
 <p align="center">Follow <a href="https://github.com/bildhaus">@bildhaus</a> for new projects and releases.</p>
