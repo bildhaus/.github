@@ -10,6 +10,12 @@
 
 ## Current projects
 
+### [explorie](https://github.com/bildhaus/explorie)
+
+A robust file manager for Windows and macOS.
+
+[Releases](https://github.com/bildhaus/explorie/releases) · [Source](https://github.com/bildhaus/explorie)
+
 ### [wheeljack](https://github.com/bildhaus/wheeljack)
 
 A local-first desktop workspace for coding agents, terminals, isolated task lanes, and review.
